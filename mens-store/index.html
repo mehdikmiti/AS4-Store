@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE | Premium Men's Clothing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span class="brand-text">LUXE</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#collection">Collection</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#new-arrivals">New Arrivals</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-icons d-flex align-items-center">
+                    <div class="search-container me-3">
+                        <div class="input-group">
+                            <input type="text" class="form-control form-control-sm" placeholder="Search..." id="searchInput">
+                            <button class="btn btn-sm btn-outline-light" type="button" id="searchBtn">
+                                <i class="bi bi-search"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <a href="#" class="nav-icon position-relative" id="wishlistIcon">
+                        <i class="bi bi-heart"></i>
+                        <span class="cart-badge" id="wishlistCount">0</span>
+                    </a>
+                    <a href="#" class="nav-icon position-relative" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+                        <i class="bi bi-bag"></i>
+                        <span class="cart-badge" id="cartCount">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-6 hero-content">
+                    <span class="hero-subtitle">New Collection 2024</span>
+                    <h1 class="hero-title">Elevate Your Style</h1>
+                    <p class="hero-description">Discover premium men's fashion crafted for the modern gentleman. Timeless designs meets contemporary elegance.</p>
+                    <div class="hero-buttons">
+                        <a href="#collection" class="btn btn-primary btn-lg">Shop Now</a>
+                        <a href="#new-arrivals" class="btn btn-outline-light btn-lg">View Collection</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <i class="bi bi-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <div class="feature-item">
+                        <i class="bi bi-truck"></i>
+                        <h5>Free Shipping</h5>
+                        <p>On orders over $100</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="feature-item">
+                        <i class="bi bi-shield-check"></i>
+                        <h5>Secure Payment</h5>
+                        <p>100% secure checkout</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="feature-item">
+                        <i class="bi bi-arrow-return-left"></i>
+                        <h5>Easy Returns</h5>
+                        <p>30-day return policy</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="feature-item">
+                        <i class="bi bi-headset"></i>
+                        <h5>24/7 Support</h5>
+                        <p>Dedicated support team</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-subtitle">Browse By</span>
+                <h2 class="section-title">Categories</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="category-card" onclick="filterProducts('suits')">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=400&fit=crop" alt="Suits">
+                        </div>
+                        <div class="category-overlay">
+                            <h3>Suits</h3>
+                            <p>24 Products</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="category-card" onclick="filterProducts('shirts')">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1595341888016-a18b36f32b87?w=600&h=400&fit=crop" alt="Shirts">
+                        </div>
+                        <div class="category-overlay">
+                            <h3>Shirts</h3>
+                            <p>36 Products</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="category-card" onclick="filterProducts('casual')">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1551698618-1d4b49c0b32b?w=600&h=400&fit=crop" alt="Casual">
+                        </div>
+                        <div class="category-overlay">
+                            <h3>Casual Wear</h3>
+                            <p>42 Products</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="collection" class="products-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-subtitle">Our Products</span>
+                <h2 class="section-title">Featured Collection</h2>
+            </div>
+            
+            <!-- Filter and Sort Controls -->
+            <div class="filter-sort-controls mb-4">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="filter-buttons">
+                            <button class="btn btn-filter active" data-filter="all">All</button>
+                            <button class="btn btn-filter" data-filter="suits">Suits</button>
+                            <button class="btn btn-filter" data-filter="shirts">Shirts</button>
+                            <button class="btn btn-filter" data-filter="casual">Casual</button>
+                            <button class="btn btn-filter" data-filter="accessories">Accessories</button>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="sort-controls d-flex align-items-center justify-content-md-end gap-3">
+                            <span class="product-count text-muted" id="productCount">12 Products</span>
+                            <select class="form-select form-select-sm" id="sortSelect" style="width: auto;">
+                                <option value="default">Sort by</option>
+                                <option value="name-asc">Name: A-Z</option>
+                                <option value="name-desc">Name: Z-A</option>
+                                <option value="price-asc">Price: Low to High</option>
+                                <option value="price-desc">Price: High to Low</option>
+                                <option value="popularity">Popularity</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="row g-4" id="productsGrid">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-dark btn-lg" id="loadMore">Load More Products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section id="new-arrivals" class="new-arrivals-section py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="arrivals-content">
+                        <span class="section-subtitle">Just Dropped</span>
+                        <h2 class="section-title">New Arrivals</h2>
+                        <p class="lead">Be the first to discover our latest collection. Fresh styles, premium quality, and timeless designs await.</p>
+                        <div class="countdown-timer mb-4">
+                            <div class="timer-item">
+                                <span id="days">02</span>
+                                <small>Days</small>
+                            </div>
+                            <div class="timer-item">
+                                <span id="hours">18</span>
+                                <small>Hours</small>
+                            </div>
+                            <div class="timer-item">
+                                <span id="minutes">45</span>
+                                <small>Minutes</small>
+                            </div>
+                            <div class="timer-item">
+                                <span id="seconds">30</span>
+                                <small>Seconds</small>
+                            </div>
+                        </div>
+                        <a href="#collection" class="btn btn-primary btn-lg">Shop New Arrivals</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="arrivals-image">
+                        <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=800&h=600&fit=crop" alt="New Arrivals" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p>"Exceptional quality and fit. The attention to detail in every piece is remarkable. LUXE has become my go-to for formal wear."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Customer">
+                            <div>
+                                <h6>Michael Chen</h6>
+                                <small>Business Executive</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p>"The customer service is outstanding. Fast shipping, easy returns, and the clothes look even better in person. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Customer">
+                            <div>
+                                <h6>David Williams</h6>
+                                <small>Marketing Director</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p>"I've been shopping here for years. The quality never disappoints, and the styles are always on trend. Worth every penny."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face" alt="Customer">
+                            <div>
+                                <h6>James Anderson</h6>
+                                <small>Entrepreneur</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <span class="section-subtitle">Our Story</span>
+                        <h2 class="section-title">About LUXE</h2>
+                        <p class="lead">Founded in 2020, LUXE represents the pinnacle of men's fashion, combining timeless elegance with contemporary design.</p>
+                        <p>Our mission is to provide discerning gentlemen with premium quality clothing that exudes confidence and sophistication. Each piece in our collection is carefully crafted from the finest materials, ensuring exceptional comfort and durability.</p>
+                        <p>From business suits to casual wear, our curated selection reflects our commitment to quality, style, and the modern man's lifestyle.</p>
+                        <div class="about-stats mt-4">
+                            <div class="row">
+                                <div class="col-4">
+                                    <h3>500+</h3>
+                                    <p>Premium Products</p>
+                                </div>
+                                <div class="col-4">
+                                    <h3>50K+</h3>
+                                    <p>Happy Customers</p>
+                                </div>
+                                <div class="col-4">
+                                    <h3>4.9★</h3>
+                                    <p>Average Rating</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=600&fit=crop" alt="About LUXE" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5 bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-subtitle">Get in Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="contact-card text-center">
+                        <div class="contact-icon mb-3">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <h5>Visit Our Store</h5>
+                        <p>123 Fashion Street<br>New York, NY 10001<br>United States</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="contact-card text-center">
+                        <div class="contact-icon mb-3">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+                        <h5>Call Us</h5>
+                        <p>Main: +1 (555) 123-4567<br>Support: +1 (555) 987-6543<br>Mon-Fri: 9AM-6PM EST</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="contact-card text-center">
+                        <div class="contact-icon mb-3">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <h5>Email Us</h5>
+                        <p>General: info@luxe.com<br>Support: support@luxe.com<br>Orders: orders@luxe.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-lg-8 mx-auto">
+                    <div class="contact-form">
+                        <h3 class="text-center mb-4">Send Us a Message</h3>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section py-5">
+        <div class="container">
+            <div class="newsletter-box">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h3>Subscribe to Our Newsletter</h3>
+                        <p>Get exclusive offers, early access to new arrivals, and style tips delivered to your inbox.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <form class="newsletter-form" id="newsletterForm">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Enter your email" required>
+                                <button class="btn btn-primary" type="submit">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand">
+                        <h3>LUXE</h3>
+                        <p>Premium men's fashion for the modern gentleman. Quality, style, and sophistication in every piece.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-twitter"></i></a>
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-links">
+                        <h5>Quick Links</h5>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#collection">Collection</a></li>
+                            <li><a href="#new-arrivals">New Arrivals</a></li>
+                            <li><a href="#about">About Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-links">
+                        <h5>Categories</h5>
+                        <ul>
+                            <li><a href="#">Suits</a></li>
+                            <li><a href="#">Shirts</a></li>
+                            <li><a href="#">Casual Wear</a></li>
+                            <li><a href="#">Accessories</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-contact">
+                        <h5>Contact Us</h5>
+                        <p><i class="bi bi-geo-alt"></i> 123 Fashion Street, New York, NY 10001</p>
+                        <p><i class="bi bi-envelope"></i> support@luxe.com</p>
+                        <p><i class="bi bi-telephone"></i> +1 (555) 123-4567</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LUXE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Wishlist Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="wishlistOffcanvas">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">My Wishlist</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="wishlistItems" class="wishlist-items">
+                <p class="text-muted text-center py-5">Your wishlist is empty</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Shopping Cart</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="cartItems" class="cart-items">
+                <p class="text-muted text-center py-5">Your cart is empty</p>
+            </div>
+            <div class="cart-summary mt-4" id="cartSummary" style="display: none;">
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Subtotal:</span>
+                    <span id="cartSubtotal">$0.00</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Shipping:</span>
+                    <span>Free</span>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between mb-3">
+                    <strong>Total:</strong>
+                    <strong id="cartTotal">$0.00</strong>
+                </div>
+                <button class="btn btn-primary w-100" onclick="checkout()">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="modal fade" id="productModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="productModalContent">
+                    <!-- Product details will be dynamically inserted -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="toast" class="toast" role="alert">
+            <div class="toast-body">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span id="toastMessage">Item added to cart!</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
